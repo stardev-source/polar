@@ -156,7 +156,7 @@ html {
   --sky-blue: rgba(135, 206, 250, 0.6);
   --hero-beckground-color: #ffe4eb;
   ---grey: #666666;
-  --oranga: #f6762c;
+  --oranga: #f6762c; 
 }
 ::selection {
   background-color: var(--black);
@@ -450,6 +450,7 @@ body {
 .hero-image {
   width: 560px;
   height: 740px;
+
 }
 
 .features {
